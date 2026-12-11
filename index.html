@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Diego Castro Estrada</title>
-        <link rel="stylesheet" href="https://latex.now.sh/style.css">
+        <link rel="stylesheet" href="latex-css-master/style.css">
 
         <style type="text/css">
-            body { max-width: 150ch !important; font-size: 18px !important, }
-             /* Three image containers (use 25% for four, and 50% for two, etc) */
-            .column {
-              float: left;
-              width: 50%;
-              padding: 5px;
+            body { max-width: 150ch !important; font-size: 18px !important; }
+
+            .center {
+                text-align: center;
             }
 
-            /* Clear floats after image containers */
-            .row::after {
-              content: "";
-              clear: both;
-              display: table;
+            .center img, .center iframe {
+                max-width: 100%;
+                height: auto;
+            }
+
+            .center iframe {
+                aspect-ratio: 16 / 9;
             }
 
             li {
@@ -32,77 +32,93 @@
         </style>
 
         <!-- Search Engine -->
-        <meta name="description" content="I'm a researcher interested in acheiving XAI in NLP via methods in applied mathematics.">
+        <meta name="description" content="Researcher interested in making machine learning more robust and private, especially for natural language, using tools from optimization and geometry.">
         <!-- Schema.org for Google -->
         <meta itemprop="name" content="Diego Castro Estrada">
-        <meta itemprop="description" content="I'm a researcher interested in acheiving XAI in NLP via methods in applied mathematics.">
+        <meta itemprop="description" content="Researcher interested in making machine learning more robust and private, especially for natural language, using tools from optimization and geometry.">
         <!-- Twitter -->
         <meta name="twitter:card" content="summary">
         <meta name="twitter:title" content="Diego Castro Estrada">
-        <meta name="twitter:description" content="I'm a researcher interested in acheiving XAI in NLP via methods in applied mathematics.">
+        <meta name="twitter:description" content="Researcher interested in making machine learning more robust and private, especially for natural language, using tools from optimization and geometry.">
         <!-- Open Graph general (Facebook, Pinterest & Google+) -->
-        <meta name="og:title" content="Diego Castro Estrada">
-        <meta name="og:description" content="I'm a researcher interested in acheiving XAI in NLP via methods in applied mathematics.">
-        <meta name="og:locale" content="en_US">
-        <meta name="og:type" content="website">
-        <!-- Global site tag (gtag.js) - Google Analytics -->
-
+        <meta property="og:title" content="Diego Castro Estrada">
+        <meta property="og:description" content="Researcher interested in making machine learning more robust and private, especially for natural language, using tools from optimization and geometry.">
+        <meta property="og:locale" content="en_US">
+        <meta property="og:type" content="website">
     </head>
     <body class="latex-dark">
         <header>
         <h1>Diego Castro Estrada</h1>
-        <center>
-            <img src='picme3_edit.jpeg' height=350 width=350>
-        </center>
+        <div class="center">
+            <img src="picme3_edit.jpeg" alt="Photo of Diego Castro Estrada" width="350" height="350">
+        </div>
 
         <br>
-        <h3 align=center>
-            <a href=./CV_DCE_04-2024.pdf>CV</a>
-        <h5 align=center>
-            <strong>Email: dcast230@fiu.edu/dicaes@mit.edu</strong>
-        <br>
+        <h3 class="center">
+            <a href="./CV_DCE.pdf">CV</a>
+        </h3>
+        <h5 class="center">
+            <strong>Email: <a href="mailto:dcast230@fiu.edu">dcast230@fiu.edu</a> / <a href="mailto:dcas921@gmail.com">dcas921@gmail.com</a></strong>
+        </h5>
         </header>
         <h2>About</h2>
         <p>
-            I'm a graduate in both Computer Science and Mathematics from Florida International University.
-            I'm interested in exploring ways to make machine learning more <b><em>robust</em></b> and <b><em>interpretable</em></b>, especially
-            in the context of <b><em>natural language</em></b>. I plan on approaching these questions from a mathematical point of view
-            by leveraging tools from optimization and geometry.
+            Hi! I'm Diego, a researcher interested in making machine learning more <b><em>robust</em></b> and <b><em>private</em></b>,
+            especially for <b><em>natural language</em></b>, using tools from optimization and geometry. Right now, I'm most curious
+            about how fine-tuning and other ways of adapting a model change these properties. I did my undergrad at Florida
+            International University (FIU), where I double-majored in Computer Science and Mathematics.
+        </p>
+        <p>
+            Since 2025, I've been working with Dr. Kimberly Villalobos Carballo, an assistant professor at NYU. We look at how
+            easily adversarial attacks can fool fine-tuned LLM classifiers on medical text, and how well different defenses hold up.
+        </p>
+        <p>
+            At FIU, I spent four years in Dr. Mark Finlayson's Cognac Lab, figuring out how cultural motifs carry implicit meaning
+            in text. I also spent a summer at MIT researching transfer learning that preserves privacy and fairness, and another
+            at FIU thinking about Riemannian geometry.
+        </p>
+        <p>
+            Outside of research, I've worked as a data scientist and software engineer in insurance and reinsurance at Lockton Re
+            and MNK Seguros, mostly running statistical analyses and building tools that saved my teams a lot of manual work.
+        </p>
+        <p>
+            I like, among other things, reading, coffee, and soccer. I also sometimes play the piano.
         </p>
 
         <h2>Publications</h2>
             <ul>
                 <li> 
-                    Acharya A., <u><b>D. Castro Estrada</b></u>, S. Dahal, W.H. Yarlott, D. Gomez, and M.A. Finlayson. 2024.
-                    "Discovering Implicit Associations of Cultural Motifs from Text."
+                    Acharya, A., <u><b>D. Castro Estrada</b></u>, S. Dahal, W.V.H. Yarlott, D. Gomez, and M.A. Finlayson. 2024.
+                    “Discovering Implicit Meanings of Cultural Motifs from Text.”
                     Sixth Workshop on NLP and Computational Social Science (NLP+CSS),
                     2024 Annual Conference of the North American Chapter of the Association for Computational Linguistics 
                     (NAACL 2024). Mexico City, Mexico.
                 </li>
 
                 <li>
-                    Yarlott, W.V.H., A. Acharya, <u><b>D. Castro-Estrada</b></u>, D. Gomez, and M.A. Finlayson. 2024.
+                    Yarlott, W.V.H., A. Acharya, <u><b>D. Castro Estrada</b></u>, D. Gomez, and M.A. Finlayson. 2024.
                     “GOLEM: GOld standard for Learning and Evaluation of Motifs.”
                     The 2024 Joint International Conference on Computational Linguistics,
-                    Language Resources and Evaluation (COLING-LREC). Torino, Italy.
+                    Language Resources and Evaluation (LREC-COLING 2024). Torino, Italy.
                 </li>
 
                 <li>
-                    Yarlott, W.V.H., A. Ochoa, A. Acharya, L. Bobrow, <u><b>D. Castro-Estrada</b></u>, D. Gomez, J. Zheng, D. McDonald, C. Miller, and M.A. Finlayson. 2021.
+                    Yarlott, W.V.H., A. Ochoa, A. Acharya, L. Bobrow, <u><b>D. Castro Estrada</b></u>, D. Gomez, J. Zheng, D. McDonald, C. Miller, and M.A. Finlayson. 2021.
                     “Finding Trolls Under Bridges: Preliminary Work on a Motif Detector.”
-                    Advances in Cognitive Systems. Virtual Conference
+                    Advances in Cognitive Systems (ACS 2021). Virtual conference.
+                    <a href="./ACS-21_paper_23.pdf">[pdf]</a>
                 </li>
 
                 <li>
-                    Yarlott, W.V.H., A. Ochoa, A. Acharya, L. Bobrow, <u><b>D. Castro-Estrada</b></u>, D. Gomez, J. Zheng, D. McDonald, C. Miller, and M.A. Finlayson. 2021.
-                    “AI models for detecting motifs in a text collection” Literature &amp; Culture and/as Intelligent Systems. Stuttgart, Germany.
+                    Yarlott, W.V.H., A. Ochoa, A. Acharya, L. Bobrow, <u><b>D. Castro Estrada</b></u>, D. Gomez, J. Zheng, D. McDonald, C. Miller, and M.A. Finlayson. 2021.
+                    “AI Models for Detecting Motifs in a Text Collection.” Literature &amp; Culture and/as Intelligent Systems. Stuttgart, Germany.
                 </li>
             </ul>
 
         <h2>Featured Articles</h2>
             <ul>
                 <li>
-                    <a href=https://case.fiu.edu/mathstat/news-events/students-from-the-department-of-mathematics-and-statistics-win-case-awards-including-best-dissertation/index.html>
+                    <a href="https://case.fiu.edu/mathstat/news-events/students-from-the-department-of-mathematics-and-statistics-win-case-awards-including-best-dissertation/index.html">
                         Students from the Department of Mathematics and Statistics win CASE Awards including Best Dissertation.
                     </a>
                 </li>
@@ -113,7 +129,7 @@
                 <li>
                     <b>Transfer Learning with Constraints (@MIT)</b><br>
                     
-                    <p style=margin-left:40px>
+                    <p style="margin-left:40px">
                     Presented work done at MIT Summer Research Program (MSRP) under the supervision of
                     Drs. Asuman Ozdaglar and Alireza Fallah. We worked on the development of a
                     framework for transfer learning that gives guarantees on the preservation of
@@ -125,20 +141,20 @@
                     </p>
                     <br>
 
-                    <center>
+                    <div class="center">
                         <iframe width="560" height="315"
                             src="https://www.youtube.com/embed/JhxlhTfD3Mo?si=Ot8zBzPKBljiymmY" title="YouTube video player" frameborder="0"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;
                             picture-in-picture; web-share" allowfullscreen>
                         </iframe><br>
-                        <img src="poster_mit.jpg" width="560" height="315">
-                    </center>
+                        <img src="poster_mit.jpg" alt="Poster: Transfer Learning with Constraints" width="560" height="315">
+                    </div>
                 </li>
 
                 <li>
                     <b>Pointwise Bi-Slant Riemannian Submersions (@FIU Math)</b>
 
-                    <p style=margin-left:40px>
+                    <p style="margin-left:40px">
                     Presented work done at FIU's Applied Mathematics Research Program for Undergraduates (AMRPU)
                     in collaboration with Grayson Light. Our project explored the properties of a novel type of Riemannian
                     Submersion from an almost-product Riemannian manifold into a Riemannian manifold called 
@@ -146,7 +162,7 @@
                     factor the PBSRSs into vertical and horizontal components. We also outline the conditions under which
                     such distributions are totally-geodesic, integrable, and pluriharmonic.
                     <br>
-                    <a href=./pointwise_bi_slant_Riemannian_submersion_in_almost_product_context_technical_report.pdf>[report available here]</a>
+                    <a href="./pointwise_bi_slant_Riemannian_submersion_in_almost_product_context_technical_report.pdf">[report available here]</a>
                     </p>
                     <br>
                 </li>
@@ -154,7 +170,7 @@
                 <li>
                     <b>Information-Theoretic Inequality System Prover (@FIU KFSCIS)</b>
 
-                    <p style=margin-left:40px>
+                    <p style="margin-left:40px">
                     Presented work done during Capstone I (part 1 of the senior project class at FIU). Worked with a
                     team to develop a Fourier-Motzkin based system to evaluate the validity of systems of inequalities
                     involving information-theoretic quantities (entropy, mutual information, cross-entropy, etc...).
@@ -162,9 +178,9 @@
                     </p>
                     <br>
 
-                    <center>
-                        <img src="itisp.jpg" width="560" height="315">
-                    </center>
+                    <div class="center">
+                        <img src="itisp.jpg" alt="Poster: Information-Theoretic Inequality System Prover" width="560" height="315">
+                    </div>
                 </li>
             </ul>
     </body>
